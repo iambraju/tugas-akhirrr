@@ -1,0 +1,139 @@
+/* style.css - Portofolio Pribadi (versi tampilan saja) */
+
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", "Roboto", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* Container umum */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.site-header {
+  background: #0f1724;
+  color: #fff;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+}
+.brand {
+  font-size: 1.4rem;
+  letter-spacing: 0.3px;
+}
+.nav a {
+  color: #e6eef8;
+  text-decoration: none;
+  margin-left: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 36, 0.06);
+  margin: 20px 0;
+}
+
+/* About */
+.about {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.profile {
+  width: 130px;
+  height: 130px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+.meta {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+.project h3 {
+  color: #111827;
+  margin-bottom: 6px;
+}
+.project p {
+  color: #374151;
+}
+
+/* Skills */
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.skills li {
+  background: #eef2ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #1e3a8a;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 18px 0;
+  color: #fff;
+  background: #0b1220;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .site-header .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile {
+    width: 110px;
+    height: 110px;
+  }
+}
